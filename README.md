@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there 👋 I’m Yehor Kuzmenko
+I am a **Data Analyst** working at **NPC Ukrenergo**, where I focus on analyzing energy and economic data to support data-driven decision-making.
+## What I do
+- Work with structured data and analytical reports
+- Build dashboards and visualizations
+- Explore patterns in economic and energy-related datasets
 
-<!--
-**Kuzmenko-Yehor/Kuzmenko-Yehor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills & Tools
+- **Excel** - advanced analytics, reporting
+- **SQL** - data extraction and aggregation
+- **Power BI** - dashboards and data storytelling
+- **Python** - data analysis, clustering, visualization
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+I am particularly interested in clear, insightful, automated and interactive data visualization and transforming complex data into understandable analytical stories.
+## Education
+- Master’s student in International Economic Relations
+- Currently studying Python for data analysis
+## Location
+Kyiv, Ukraine
+## Contact
+Email: kuzmenko.yehor@gmail.com
