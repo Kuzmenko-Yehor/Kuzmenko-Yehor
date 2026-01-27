@@ -1,5 +1,5 @@
 # Hi there 👋 I’m Yehor Kuzmenko
-I am a **Data Analyst** working at **NPC Ukrenergo**, where I focus on analyzing energy and economic data to support data-driven decision-making.
+I am a **Data Analyst** working at **NPC Ukrenergo**
 ## What I do
 - Work with structured data and analytical reports
 - Build dashboards and visualizations
