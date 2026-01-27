@@ -9,7 +9,7 @@ I am a **Data Analyst** working at **NPC Ukrenergo**
 - **Excel** - advanced analytics, reporting
 - **SQL** - data extraction and aggregation
 - **Power BI** - dashboards and data storytelling
-- **Python** - data analysis, clustering, visualization
+- **Python** - data analysis, visualization
 
 ## Interests
 I am particularly interested in clear, insightful, automated and interactive data visualization and transforming complex data into understandable analytical stories.
